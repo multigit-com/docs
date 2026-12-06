@@ -1,0 +1,75 @@
+site_name: multigit docs
+site_url: https://docs.multigit.com/
+site_description: Platform-independent Git ecosystem, [domain]/[org]/[project] layout, Planfile Sync, PersonAuth and Lockerless
+site_author: multigit-com
+repo_url: https://github.com/multigit-com/docs
+repo_name: multigit-com/docs
+edit_uri: edit/main/docs/
+copyright: multigit.com — Platform-independent Git & Planfile ecosystem
+
+theme:
+  name: material
+  language: en
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Overview: index.md
+  - Workspace [domain]/[org]/[project]: workspace-layout.md
+  - Git Platforms (6): forges.md
+  - Planfile Sync: planfile-sync.md
+  - PersonAuth & Lockerless: auth-lockerless.md
+  - Python CLI & SDK: cli-sdk.md
+  - REST API (api.multigit.com): api.md
+  - Ecosystem Migration Plan: migration.md
+
+not_in_nav: |
+  llms.txt
+  robots.txt
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+
+plugins:
+  - search
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
