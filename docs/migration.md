@@ -7,4 +7,4 @@ MultiGit consolidates platform-independent Git & Planfile tooling from `semcod/*
 3. **Phase 3 (Critical Core, 8 repos):** `validator-agent`, `planfile`, and `planfile-{analyzer,dsl,graph,io,journal,semantic}`.
 4. **Integrate-Only (13 repos):** `uri-twin-*`, `urirun-connector-*`, `credential-vault`, `config`, `llm-account-hub`, `wellmanifest/planfile`.
 
-For the full migration checklist, see `docs/MIGRATION-PLAN.md` in [multigit-com/www](https://github.com/multigit-com/www).
+For the full migration checklist, see `docs/MIGRATION-PLAN.md` in the private `multigit-com/www` repository.
