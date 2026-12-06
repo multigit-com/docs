@@ -65,8 +65,9 @@ sequenceDiagram
 | Component | URI Bus Profile | Trace &amp; Ledger Status |
 | :--- | :--- | :--- |
 | **`wellmanifest/logs`** | Schema SSOT (`wellmanifest.logs/uribus-autonomy-profile/v1`) | Reference conformance validator (`uribus_autonomy_check.py`) |
-| **`multigit-com/api`** | **`contracts/uribus-autonomy.profile.v1.json`** | `X-UriBus-Trace-Id` header + `GET /v1/uribus/catalog` |
-| **`taskinity/python`** | **`contracts/uribus-autonomy.profile.v1.json`** | Shared host NDJSON `plan -> log` ledger + `OQLLMClient` trace propagation |
-| **`taskinity/api`** | **`contracts/uribus-autonomy.profile.v1.json`** | `X-UriBus-Trace-Id` header + `GET /v1/uribus/catalog` |
-| **`oqllm` &amp; `twinerd/prepanel`** | Pending profile | Active route/service catalogs (`proc://oqllm/*`, `service://`), pending shared ledger |
-| **`multigit-com/python`** | Pending profile | Pending `proc://multigit/*` and trace propagation |
+| **`multigit-com/{www,api,python}`** | **`contracts/uribus-autonomy.profile.v1.json`** | **LIVE &amp; verified** (`X-UriBus-Trace-Id`, `/api/v1/uribus/catalog`, `/v1/uribus/catalog`, `proc://multigit/*`, NDJSON `plan -> log` ledger) |
+| **`taskinity/{www,api,python}`** | **`contracts/uribus-autonomy.profile.v1.json`** | **LIVE &amp; verified** (`X-UriBus-Trace-Id`, `/api/v1/uribus/catalog`, `/v1/uribus/catalog`, NDJSON `plan -> log` ledger + `OQLLMClient`) |
+| **`oqllm/api`** | Profile PR `#25` open (`MERGEABLE`) | **LIVE &amp; verified** (`https://api.oqllm.com/v1/uribus/catalog`, `X-UriBus-Trace-Id`, `X-UriBus-Span-Id`, upstream relay ledger) |
+| **`twinerd/prepanel`** | **`.governance/uribus-autonomy.profile.v1.json`** | **Merged on `main`** (`llm_vm_bridge.py` Claude/Codex CLI `plan -> log` ledger + `/v1/uribus/{catalog,metrics}`) |
+| **`oqllm/proxy` &amp; `personauth/personauth-com`** | Profile PRs (`#113`, `#5`) open | **PRs open** (`oqllm/proxy#112`, `personauth-com#4` — `X-UriBus-Trace-Id` forwarding &amp; `/v1/uribus/catalog`) |
+| **`lockerless/lockerless-com`** | Profile pending (`ticket-032` active) | Active (`proc://lockerless/*` + `trace_id` audit trail) |
