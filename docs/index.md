@@ -22,7 +22,7 @@ flowchart LR
 
 | Portal / Repo | Purpose | Visibility |
 | :--- | :--- | :--- |
-| [multigit.com](https://multigit.com/) | Ecosystem portal, PersonAuth login & Lockerless `share.open` connect (`multigit-com/www`) | Public |
+| [multigit.com](https://multigit.com/) | Ecosystem portal, PersonAuth login & Lockerless `share.open` connect (`multigit-com/www`) | Private (repo) / Public (site) |
 | [docs.multigit.com](https://docs.multigit.com/) | MkDocs Material documentation & `llms.txt` (`multigit-com/docs`) | Public |
-| `api.multigit.com` | OpenAPI 3.1 gateway, schemas & Plesk PHP adapter (`multigit-com/api`) | Private |
+| [api.multigit.com](https://api.multigit.com/) | OpenAPI 3.1 gateway, schemas & Plesk PHP adapter (`multigit-com/api`) | Private (repo) / Public (API) |
 | [github.com/multigit-com/python](https://github.com/multigit-com/python) | `multigit` CLI & Python SDK (`auth`, `vault`, `planfile`, `exec`, `repos`, `workspace`) | Public |
