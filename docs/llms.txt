@@ -1,0 +1,22 @@
+# multigit
+
+> MultiGit (`multigit.com`) is a platform-independent Git & Planfile ecosystem supporting 6 Git hosting
+> platforms (GitHub, GitLab, Gitea/Forgejo, Bitbucket, OneDev, local/mesh Git), canonical
+> `[domain]/[org]/[project]` workspace layout, PersonAuth identity (OIDC+PKCE and RFC 8628), and
+> Lockerless short-lived credential leases (including per-user `share.open` vault connection).
+
+## Documentation
+
+- [Overview](https://docs.multigit.com/): ecosystem architecture and portal overview
+- [Workspace [domain]/[org]/[project]](https://docs.multigit.com/workspace-layout/): canonical multi-forge checkout layout & legacy migration
+- [Git Platforms (6)](https://docs.multigit.com/forges/): GitHub, GitLab, Gitea/Forgejo, Bitbucket, OneDev, local/mesh Git
+- [Planfile Sync](https://docs.multigit.com/planfile-sync/): bidirectional task sync across Git forges, Jira, and Linear
+- [PersonAuth & Lockerless](https://docs.multigit.com/auth-lockerless/): OIDC+PKCE, RFC 8628, `lease.issue`, and per-user `share.open` connect
+- [Python CLI & SDK](https://docs.multigit.com/cli-sdk/): `multigit auth|vault|planfile|exec|repos|workspace`
+- [REST API](https://docs.multigit.com/api/): `api.multigit.com` OpenAPI 3.1 endpoints
+- [Ecosystem Migration Plan](https://docs.multigit.com/migration/): phased migration into `multigit-com`
+
+## Ecosystem Portals
+
+- Portal: [https://multigit.com/](https://multigit.com/)
+- Identity provider: [https://personauth.com/.well-known/openid-configuration](https://personauth.com/.well-known/openid-configuration)
