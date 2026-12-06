@@ -1,1 +1,1 @@
-{"domain":"docs.multigit.com","deployment_webspace":"docs.multigit.com","host":"prototypowanie.pl","sftp_host":"prototypowanie.pl","remote_path":"/var/www/vhosts/docs.multigit.com/httpdocs","source_dir":"site","exclude":[".git",".git/*",".DS_Store"],"apply":false}
+{"domain":"docs.multigit.com","deployment_webspace":"multigit.com","host":"prototypowanie.pl","sftp_host":"prototypowanie.pl","remote_path":"/var/www/vhosts/multigit.com/docs.multigit.com","source_dir":"site","exclude":[".git",".git/*",".DS_Store"],"apply":false}
