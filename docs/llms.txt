@@ -8,6 +8,7 @@
 ## Documentation
 
 - [Overview](https://docs.multigit.com/): ecosystem architecture and portal overview
+- [Architecture Flows & URI Bus](https://docs.multigit.com/architecture-flows/): Mermaid flows for MultiGit, Planfile, OQLLM, Twinerd VM (Claude/Codex CLI), TellMesh, Lockerless SSH CA, and `proc://uribus/`
 - [Workspace [domain]/[org]/[project]](https://docs.multigit.com/workspace-layout/): canonical multi-forge checkout layout & legacy migration
 - [Git Platforms (6)](https://docs.multigit.com/forges/): GitHub, GitLab, Gitea/Forgejo, Bitbucket, OneDev, local/mesh Git
 - [Planfile Sync](https://docs.multigit.com/planfile-sync/): bidirectional task sync across Git forges, Jira, and Linear

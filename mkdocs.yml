@@ -38,6 +38,7 @@ theme:
 nav:
   - Overview: index.md
   - Workspace [domain]/[org]/[project]: workspace-layout.md
+  - Architecture Flows & URI Bus: architecture-flows.md
   - Git Platforms (6): forges.md
   - Planfile Sync: planfile-sync.md
   - PersonAuth & Lockerless: auth-lockerless.md
