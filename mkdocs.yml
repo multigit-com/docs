@@ -47,6 +47,9 @@ nav:
   - REST API (api.multigit.com): api.md
   - Ecosystem Migration Plan: migration.md
 
+exclude_docs: |
+  README.md
+
 not_in_nav: |
   llms.txt
   robots.txt
