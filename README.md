@@ -14,3 +14,8 @@ make serve
 ```bash
 ./scripts/plesk-publish.sh plan
 ```
+
+## Dokumentacja i błędy
+
+- [Indeks dokumentacji](docs/README.md)
+- [Katalog błędów](errors/README.md)
